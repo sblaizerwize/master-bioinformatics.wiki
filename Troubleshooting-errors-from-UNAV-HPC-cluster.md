@@ -66,16 +66,6 @@ Apr-13 21:10:28.468 [TaskFinalizer-4] DEBUG nextflow.Session - Session aborted -
 
 ## Proposed solution 1
 Increase memory in .config file 
-
-```
-withName: 'NFCORE_RNASPLICE:RNASPLICE:RMATS:RMATS_POST' {
-    scratch = true
-    cpus = 4
-    memory = { 16.GB * task.attempt }
-    time = '12h'
-}
-```
-
 <details>
   <summary>Before</summary>
   <code>
