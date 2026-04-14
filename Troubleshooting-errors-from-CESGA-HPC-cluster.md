@@ -1,4 +1,4 @@
-This section includes common issues and their solution while working on UNAV or CESGA HPC clusters while implementing the `nf-core/rnasplice` pipeline from Nextflow on 86 colorectal samples
+This section includes common issues and their solution while working on CESGA HPC clusters while implementing the `nf-core/rnasplice` pipeline from Nextflow on 86 colorectal samples
 
 # Issue 1 
 
