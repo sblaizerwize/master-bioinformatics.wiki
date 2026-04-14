@@ -78,8 +78,25 @@ withName: 'NFCORE_RNASPLICE:RNASPLICE:RMATS:RMATS_POST' {
 
 <details>
   <summary>Before</summary>
-  Description1
+  <code>
+  withName: 'NFCORE_RNASPLICE:RNASPLICE:RMATS:RMATS_POST' {
+    scratch = true
+    cpus = 4
+    memory = { 8.GB * task.attempt }
+    time = '12h'
+  }
+  </code>
+</details>
+
+<details>
   <summary>After</summary>
-  Description2
+  <code>
+  withName: 'NFCORE_RNASPLICE:RNASPLICE:RMATS:RMATS_POST' {
+    scratch = true
+    cpus = 4
+    memory = { 16.GB * task.attempt }
+    time = '12h'
+  }
+  </code>
 </details>
 
